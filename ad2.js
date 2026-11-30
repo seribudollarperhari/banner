@@ -1,12 +1,4 @@
 document.write(`
-<script>
-  atOptions = {
-    'key' : '8508d7c88d96132c3cfe5aafbddb5a9c',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-<\/script>
-<script src="//bancadeltempoidea.org/22/8508d7c88d96132c3cfe5aafbddb5a9c"><\/script>
+<script async fetchpriority="high" data-cfasync="false" src="//bauval.org/21/6683f4839a05cff47fc63acd1bd5b87e"><\/script>
+<div id="container-6683f4839a05cff47fc63acd1bd5b87e"></div>
 `);
