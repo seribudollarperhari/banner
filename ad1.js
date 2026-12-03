@@ -1,12 +1,4 @@
 document.write(`
-<script>
-  atOptions = {
-    'key' : 'a317173734fbcd8901b885b17a227f72',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-<\/script>
-<script src="//bellnewyork.org/22/a317173734fbcd8901b885b17a227f72"><\/script>
+<script async fetchpriority="high" data-cfasync="false" src="//bauval.org/21/0cc9faa49eaac174288af34c41acf487"><\/script>
+<div id="container-0cc9faa49eaac174288af34c41acf487"></div>
 `);
